@@ -1,1 +1,1 @@
-https://ekive-alt.github.io/ma1800-finalsubmission
+https://github.com/ekive-alt/ma1800-finalsubmission
