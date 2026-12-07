@@ -1,0 +1,74 @@
+body {
+    text-align: center;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: white;
+    font-size: 2rem;
+
+    background: linear-gradient(67deg, rgb(109, 0, 0), black);
+    animation: gradient 0.7s ease infinite;
+    background-size: 400% 400%;
+
+    margin: 0;
+    overflow-x: hidden;
+    min-height: 1800px;
+}
+
+@keyframes gradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+h1 {
+    position: relative;
+    z-index: 100;
+    margin: 20px 0;
+    padding: 20px;
+}
+h2 {
+    font-size: 16px;
+    text-align: center;
+}
+
+
+img {
+    position: absolute;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+.ayoneff { top: 18%; left: 2%; width: 380px; transform: rotate(17deg); }
+.baldy { top: 18%; left: 68%; width: 260px; transform: rotate(-23deg); }
+.bonnie { top: 140%; left: 25%; width: 250px; transform: rotate(38deg); }
+.green { top: 22%; left: 85%; width: 330px; transform: rotate(-12deg); }
+.wings { top: 190%; left: 43%; width: 400px; transform: rotate(55deg); }
+.icecream { top: 25%; left: 43%; width: 400px; transform: rotate(-8deg); }
+.ifeelfantastic { top: 55%; left: 72%; width: 300px; transform: rotate(29deg); }
+.midari { top: 190%; left: 15%; width: 60px; transform: rotate(-35deg); }
+.mil { top: 75%; left: 5%; width: 380px; transform: rotate(11deg); }
+.pinky { top: 72%; left: 82%; width: 250px; transform: rotate(-45deg); }
+.pennywise { top: 70%; left: 15%; width: 350px; transform: rotate(24deg); }
+.shed { top: 65%; left: 30%; width: 500px; transform: rotate(-18deg); }
+.senpai { top: 48%; left: 28%; width: 330px; transform: rotate(42deg); }
+.cream { top: 95%; left: 75%; width: 400px; transform: rotate(-16deg); }
+.tree { top: 115%; left: 15%; width: 300px; transform: rotate(31deg); }
+.umm { top: 85%; left: 28%; width: 420px; transform: rotate(-27deg); }
+.sld { top: 155%; left: 5%; width: 260px; transform: rotate(47deg); }
+.ani { top: 165%; left: 32%; width: 400px; transform: rotate(-11deg); }
+.sio { top: 175%; left: 70%; width: 300px; transform: rotate(36deg); }
+.dentist { top: 190%; left: 15%; width: 370px; transform: rotate(-29deg); }
+.junji { top: 150%; left: 75%; width: 320px; transform: rotate(31deg); }
+.mother { top: 110%; left: 50%; width: 380px; transform: rotate(-27deg); }
+.slender { top: 200%; left: 55%; width: 350px; transform: rotate(19deg); }
+.jack { top: 225%; left: 45%; width: 280px; transform: rotate(-20deg); }
+.smilingdog { top: 155%; left: 48%; width: 250px; transform: rotate(18deg); }
+.slit { top: 225%; left: 65%; width: 300px; transform: rotate(-32deg); }
+
+img:hover {
+    transform: rotate(15deg) scale(1.1);
+    z-index: 50;
+}
+.back {
+    font-family: cursive;
+    color:white;
+    display: block; 
+}
