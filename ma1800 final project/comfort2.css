@@ -1,0 +1,53 @@
+
+body {
+    background: linear-gradient(
+        67deg,
+     #ffd6e7, #ffe5c2,  #fff5ba,#d5f5d5, #cce7ff, #dfd6ff,#ffd6e7 );
+
+    background-size: 400% 400%;
+    animation: rainbow 12s ease infinite;
+}
+
+@keyframes rainbow {
+    0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; }  100% { background-position: 0% 50%; }
+}
+
+img {
+    position: absolute;
+    transition: transform 0.4s ease;
+    cursor: pointer;
+}
+
+.adventure { top: 25%; left: 5%; width: 300px; transform: rotate(17deg); }
+.babymetal { top: 10%; left: 65%; width: 350px; transform: rotate(-18deg); }
+.bt21 { top: 30%; left: 30%; width: 300px; transform: rotate(25deg); }
+.bwl { top: 15%; left: 38%; width: 250px; transform: rotate(-12deg); }
+.cartman { top: 45%; left: 75%; width: 280px; transform: rotate(19deg); }
+.crazy { top: 65%; left: 5%; width: 350px; transform: rotate(-25deg); }
+.dantdm { top: 100%; left: 25%; width: 300px; transform: rotate(15deg); }
+.duck { top: 75%; left: 80%; width: 250px; transform: rotate(-20deg); }
+.fnaf { top: 55%; left: 35%; width: 350px; transform: rotate(30deg); }
+.frankie { top: 90%; left: 55%; width: 300px; transform: rotate(-15deg); }
+.fred { top: 115%; left: 5%; width: 280px; transform: rotate(22deg); }
+.gacha { top: 125%; left: 70%; width: 300px; transform: rotate(-28deg); }
+.goat { top: 145%; left: 35%; width: 250px; transform: rotate(13deg); }
+.guava { top: 160%; left: 5%; width: 300px; transform: rotate(-17deg); }
+.marshmellow { top: 155%; left: 65%; width: 350px; transform: rotate(25deg); }
+.miku { top: 185%; left: 30%; width: 300px; transform: rotate(-20deg); }
+.monsterhigh { top: 200%; left: 75%; width: 350px; transform: rotate(15deg); }
+.moon { top: 215%; left: 5%; width: 280px; transform: rotate(-30deg); }
+.nyan { top: 230%; left: 45%; width: 300px; transform: rotate(18deg); }
+.orange { top: 245%; left: 75%; width: 250px; transform: rotate(-12deg); }
+.pea { top: 260%; left: 15%; width: 300px; transform: rotate(28deg); }
+.peanut { top: 275%; left: 55%; width: 280px; transform: rotate(-22deg); }
+.royale { top: 290%; left: 5%; width: 350px; transform: rotate(15deg); }
+.run { top: 305%; left: 70%; width: 300px; transform: rotate(-18deg); }
+.sailormoon { top: 320%; left: 30%; width: 350px; transform: rotate(25deg); }
+.stampy { top: 335%; left: 75%; width: 280px; transform: rotate(-15deg); }
+.sunflower { top: 350%; left: 10%; width: 350px; transform: rotate(20deg); }
+.unicornpoop { top: 365%; left: 55%; width: 300px; transform: rotate(-25deg); }
+
+img:hover {
+    transform: rotate(15deg) scale(1.1);
+    z-index: 50;
+}
